@@ -1,0 +1,17 @@
+body {
+    background-color: rgb(2, 32, 87);
+}
+
+.title {
+    color: rgb(204, 213, 231);
+    font-weight: bold;
+    text-align: center;
+    font-size: 48px;
+}
+
+.secundary-text {
+    color: rgb(204, 213, 231);
+    font-size: 24px;
+
+    text-align: center;
+}
