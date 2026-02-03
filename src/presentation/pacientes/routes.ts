@@ -8,7 +8,7 @@ export class PatientesRoutes {
 
         const controllerPatientes = new ControllerPatientes();
 
-        router.get('/', controllerPatientes.getPaciente);
+        router.get('/', controllerPatientes.getAllPacientes);
         router.get('/:id', controllerPatientes.getPacienteById);
 
         router.post('/', controllerPatientes.createPaciente);

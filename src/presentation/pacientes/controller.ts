@@ -8,7 +8,7 @@ import { pacientes } from "../../Data/postgresql/data/schema/patientes.js";
 
 export class ControllerPatientes {
 
-    public getPaciente = async (req: Request, res: Response) => {
+    public getAllPacientes = async (req: Request, res: Response) => {
         try {
             const result = await db.select().from(pacientes);
             res.json(result)
